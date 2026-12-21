@@ -5,7 +5,7 @@ import { useEffect } from 'react';
 import ResetPassword from "./Resetpassword"
 function App() {
   useEffect(() => {
-    document.title = "File Tracking System";
+    document.title = "Query Tracking System";
   }, []);
   return (
     <div className="app">
